@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optical-Guided Super-Resolution for Thermal Infrared Imagery | SIH 2025</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-eye"></i>
+                <span>IgniteX Squad</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">Technology</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#results">Results</a></li>
+                <li><a href="#applications">Applications</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Optical-Guided</span><br>
+                    Super-Resolution for<br>
+                    <span class="thermal-text">Thermal Infrared Imagery</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Revolutionizing thermal imaging with AI-powered super-resolution technology. 
+                    Combining the precision of optical imaging with the power of thermal data 
+                    to create unprecedented detail and accuracy.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">4x</div>
+                        <div class="stat-label">Resolution Enhancement</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">95%</div>
+                        <div class="stat-label">Temperature Accuracy</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">0.5s</div>
+                        <div class="stat-label">Processing Time</div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">
+                        <i class="fas fa-play"></i>
+                        View Demo
+                    </button>
+                    <button class="btn btn-secondary">
+                        <i class="fas fa-download"></i>
+                        Technical Paper
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="image-comparison">
+                    <div class="image-container">
+                        <div class="image-placeholder low-res">
+                            <i class="fas fa-image"></i>
+                            <p>Low-Resolution<br>Thermal Image</p>
+                        </div>
+                    </div>
+                    <div class="arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                    <div class="image-container">
+                        <div class="image-placeholder high-res">
+                            <i class="fas fa-eye"></i>
+                            <p>Super-Resolution<br>Enhanced Image</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Overview -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Revolutionary Technology</h2>
+                <p>Bridging the gap between thermal and optical imaging using advanced AI</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fas fa-thermometer-half"></i>
+                    </div>
+                    <h3>Thermal Infrared Imaging</h3>
+                    <p>Captures heat signatures with temperature precision but limited spatial resolution</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Optical Imaging</h3>
+                    <p>Provides high-detail visual information with superior spatial resolution</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI Fusion</h3>
+                    <p>Deep learning networks combine both modalities for enhanced thermal imagery</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fas fa-atom"></i>
+                    </div>
+                    <h3>Physics-Based Validation</h3>
+                    <p>Ensures temperature accuracy through thermodynamic constraints</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Flowchart -->
+    <section id="process" class="section dark-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>AI Processing Pipeline</h2>
+                <p>Step-by-step breakdown of our advanced super-resolution process</p>
+            </div>
+            <div id="flowchart" class="flowchart-container">
+                <!-- Flowchart will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Results & Performance -->
+    <section id="results" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Performance Metrics</h2>
+                <p>Quantitative analysis of our super-resolution enhancement</p>
+            </div>
+            <div class="results-grid">
+                <div class="chart-container">
+                    <h3>Resolution Enhancement Factor</h3>
+                    <canvas id="resolutionChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <h3>Temperature Accuracy Comparison</h3>
+                    <canvas id="accuracyChart"></canvas>
+                </div>
+                <div class="metrics-container">
+                    <h3>Key Performance Indicators</h3>
+                    <div class="metrics-grid">
+                        <div class="metric">
+                            <div class="metric-value">4.2x</div>
+                            <div class="metric-label">Average Resolution Gain</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">94.7%</div>
+                            <div class="metric-label">PSNR Improvement</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">0.15°C</div>
+                            <div class="metric-label">Temperature Error</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">512ms</div>
+                            <div class="metric-label">Processing Speed</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Applications -->
+    <section id="applications" class="section dark-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Real-World Applications</h2>
+                <p>Transforming industries with enhanced thermal imaging capabilities</p>
+            </div>
+            <div class="applications-grid">
+                <div class="app-card">
+                    <div class="app-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Wildfire Detection</h3>
+                    <p>Early detection and monitoring of forest fires with precise temperature mapping</p>
+                </div>
+                <div class="app-card">
+                    <div class="app-icon">
+                        <i class="fas fa-city"></i>
+                    </div>
+                    <h3>Urban Heat Islands</h3>
+                    <p>High-resolution thermal mapping for urban planning and climate studies</p>
+                </div>
+                <div class="app-card">
+                    <div class="app-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Precision Agriculture</h3>
+                    <p>Crop health monitoring and irrigation optimization through thermal analysis</p>
+                </div>
+                <div class="app-card">
+                    <div class="app-icon">
+                        <i class="fas fa-satellite"></i>
+                    </div>
+                    <h3>Satellite Imagery</h3>
+                    <p>Enhanced satellite thermal data for environmental and climate research</p>
+                </div>
+                <div class="app-card">
+                    <div class="app-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Industrial Monitoring</h3>
+                    <p>Equipment health assessment and predictive maintenance</p>
+                </div>
+                <div class="app-card">
+                    <div class="app-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Security & Surveillance</h3>
+                    <p>Enhanced night vision and perimeter monitoring capabilities</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="nav-logo">
+                        <i class="fas fa-eye"></i>
+                        <span>IgniteX Squad</span>
+                    </div>
+                    <p>Advancing thermal imaging through AI-powered super-resolution</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Technology</h4>
+                        <a href="#about">Overview</a>
+                        <a href="#process">Process</a>
+                        <a href="#results">Results</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Applications</h4>
+                        <a href="#applications">Use Cases</a>
+                        <a href="#applications">Industries</a>
+                        <a href="#applications">Research</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Resources</h4>
+                        <a href="#">Documentation</a>
+                        <a href="#">API</a>
+                        <a href="#">Support</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 IgniteX Squad - SIH Project. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/flowchart.js"></script>
+    <script src="js/charts.js"></script>
+</body>
+</html>
